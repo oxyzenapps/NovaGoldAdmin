@@ -1,0 +1,35 @@
+using System;
+using System.Collections.Generic;
+using System.Web;
+using System.Web.Services;
+using System.Data;
+using System.Configuration;
+using System.Data.SqlClient;
+/// <summary>
+/// Summary description for WebService1
+/// </summary>
+[WebService(Namespace = "http://tempuri.org/")]
+[WebServiceBinding(ConformsTo = WsiProfiles.BasicProfile1_1)]
+public class WebService1 : System.Web.Services.WebService 
+{
+    [System.Web.Script.Services.ScriptMethod()]
+    [System.Web.Services.WebMethod]
+    public List<string> getname1(string prefixText)
+    {
+        SqlConnection con = new SqlConnection("Data Source=INVENTIVE9-PC;Initial Catalog=db_reallty;Integrated Security=True");
+        con.Open();
+        SqlCommand cmd = new SqlCommand("select (first_name+' '+last_name)[name]from TB_Employee where first_name like @Name+'%'", con);
+        cmd.Parameters.AddWithValue("@Name", prefixText);
+        SqlDataAdapter da = new SqlDataAdapter(cmd);
+        DataTable dt = new DataTable();
+        da.Fill(dt);
+        List<string> Name = new List<string>();
+        for (int i = 0; i < dt.Rows.Count; i++)
+        {
+            Name.Add(dt.Rows[i][0].ToString());
+        }
+        return Name;
+    }
+    
+}
+

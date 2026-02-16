@@ -1,0 +1,117 @@
+﻿.calTodayDay
+{
+      color:Black;
+      background-color: #cccccc;
+      	text-align: left;
+	vertical-align: top;
+}
+.calSelector
+{
+      background-color: #cccccc;
+      	text-align: left;
+	vertical-align: top;
+}
+
+.calNextPrev
+{
+      vertical-align: sub;
+     	text-align: left;
+	vertical-align: top;
+}
+.calDayStyle
+{
+	font-family: Arial Sans-Serif;
+	font-weight: normal;
+	text-decoration: none;
+	font-size: 6pt;
+	border-bottom: 2px solid #868686;
+	border-left: 2px solid #868686;
+	border-right: 2px solid #868686;
+	background-image: url(../Images/calendar/cal_date.jpg);
+	text-align: left;
+	vertical-align: top;
+}
+.calDayHeader
+{
+	font-family:Arial Sans-Serif;
+	font-weight: normal;
+	text-decoration:none;
+	font-size: 10pt;
+	border-bottom:2px solid #868686;
+	border-left:2px solid #868686;
+	border-right:2px solid #868686;  
+	background-image: url(../Images/calendar/cal-header.jpg);
+   
+    height:8px;
+}
+
+.calSelectedDay
+{
+	font-family: Arial Sans-Serif;
+	font-weight: normal;
+	text-decoration:none;
+	font-size: 6pt;
+	border-bottom: 2px solid #868686;
+	border-left: 2px solid #868686;
+	border-right: 2px solid #868686;
+	height: 16px;
+	background-image: url(../Images/calendar/cal_select.jpg);
+	background-repeat: repeat-x;
+		text-align: left;
+	vertical-align: top;
+	
+}
+.calOtherMonthDay
+{
+	font-family: Arial Sans-Serif;
+	font-weight: normal;
+	text-decoration:none;
+	font-size: 6pt;
+	border-bottom: 2px solid #868686;
+	border-left: 2px solid #868686;
+	border-right: 2px solid #868686;
+	height: 16px;
+	background-image: url(../Images/calendar/cal_date.jpg);
+	background-repeat: repeat-x;
+		text-align: left;
+	vertical-align: top;
+}
+.calTitle
+{
+      font-weight: bold;
+      border-left-color: black;
+      border-bottom-color: black;
+      border-top-color: black;
+      background-color: #A1A1A1;
+      border-right-color: black;
+      color:White;
+}
+
+.calbackground
+{
+		background-image: url(../Images/calendar/cal_back.jpg);
+		color:White;
+	    font-size : 6pt;
+	    
+	
+	}
+.caltodayDate
+{
+    font-family: Arial Sans-Serif;
+	font-weight: normal;
+	text-decoration:none;
+	font-size: 6pt;
+	border-bottom: 2px solid #868686;
+	border-left: 2px solid #868686;
+	border-right: 2px solid #868686;
+	height: 16px;
+	background-image: url(../Images/calendar/cal_event.jpg);
+	background-repeat: repeat-x;
+		text-align: left;
+	vertical-align: top;
+}
+
+.calOtherMonthDay
+{
+      color: gray;
+}

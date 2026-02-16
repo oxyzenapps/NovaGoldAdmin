@@ -1,0 +1,781 @@
+* {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+BODY {
+	PADDING-BOTTOM: 0px; LINE-HEIGHT: 18px; BACKGROUND-COLOR: #FFFFFF; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; BACKGROUND-REPEAT: repeat-x; FONT-FAMILY: Arial, Helvetica, sans-serif; HEIGHT: 100%; COLOR: #000; FONT-SIZE: 12px; PADDING-TOP: 0px
+}
+P.packages {
+	TEXT-TRANSFORM: uppercase; WIDTH: 183px; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND: url(/img/packages_tab_header.png) no-repeat; COLOR: #fff; FONT-SIZE: 12px
+}
+P.flights {
+	TEXT-TRANSFORM: uppercase; WIDTH: 239px; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND: url(/img/flights_tab_header.png) no-repeat; COLOR: #fff; FONT-SIZE: 12px
+}
+.TextBox
+{
+	font-family: Tahoma,Helvetica,sans-serif;
+	color: #333;
+	font-size: 11px;
+	text-decoration: none;
+	height: 16px;
+}
+.DropDownlist
+{
+	font-family: Tahoma,Helvetica,sans-serif;
+	color: #333;
+	font-size: 11px;
+	text-decoration: none;
+	height: 22px;
+}
+#toolTipBox {
+	BORDER-BOTTOM: 0px; POSITION: absolute; BORDER-LEFT: 0px; DISPLAY: none; BORDER-TOP: 0px; BORDER-RIGHT: 0px
+}
+.ArialFont12ptGreenBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #7ac042; FONT-SIZE: 12pt; FONT-WEIGHT: 900
+}
+A.ArialFont10ptWhiteBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 10pt; FONT-WEIGHT: 600 !important
+}
+.ArialFont11ptWhiteBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+.ArialFont14ptWhiteBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 14pt; FONT-WEIGHT: 900
+}
+.ArialFont11ptWhite {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 11pt
+}
+.ArialFont10ptLightBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #8eccf1; FONT-SIZE: 10pt
+}
+.ArialFont10ptLightBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #8eccf1; FONT-SIZE: 10pt; FONT-WEIGHT: 900
+}
+.ArialFont11ptLightBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #8eccf1; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+.ArialFont7ptWhite {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 7pt
+}
+.ArialFont8ptWhite {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 8pt
+}
+.ArialFont8ptOrange {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #e87300; FONT-SIZE: 8pt
+}
+.ArialFont9ptWhite {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #ffffff; FONT-SIZE: 9pt
+}
+.ArialFont9ptDarkBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #137398; FONT-SIZE: 9pt
+}
+.ArialFont9ptDarkBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #137398; FONT-SIZE: 9pt; FONT-WEIGHT: 900
+}
+.ArialFont9ptYellow {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #eedc00; FONT-SIZE: 9pt
+}
+.ArialFont11ptYellowBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #eedc00; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+A.ArialFont10ptYellowBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #eedc00; FONT-SIZE: 10pt; FONT-WEIGHT: 600 !important
+}
+.ArialFont7ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 7pt
+}
+.ArialFont8ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 8pt
+}
+.ArialFont8ptDarkBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #137398; FONT-SIZE: 8pt
+}
+.ArialFont8ptDarkBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #137398; FONT-SIZE: 8pt; FONT-WEIGHT: 900
+}
+.ArialFont8ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 8pt; FONT-WEIGHT: 900
+}
+.ArialFont10ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 10pt; FONT-WEIGHT: 900
+}
+.ArialFont10ptBlueBoldUnderline {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 10pt; FONT-WEIGHT: 900; TEXT-DECORATION: underline
+}
+.ArialFont9ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 9pt
+}
+.ArialFont9ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 9pt; FONT-WEIGHT: 900
+}
+.ArialFont11ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 11pt
+}
+.ArialFont12ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 12pt
+}
+.ArialFont12ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 12pt; FONT-WEIGHT: 700
+}
+.ArialFont11ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 12pt
+}
+.ArialFont11ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 12pt; FONT-WEIGHT: 700
+}
+.ArialFont11ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 10pt; FONT-WEIGHT: 900
+}
+.ArialFont11ptBlueBoldUnderline {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 10pt; FONT-WEIGHT: 900; TEXT-DECORATION: underline
+}
+.ArialFont11ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+.ArialFont16ptBlue {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 16pt; FONT-WEIGHT: 900
+}
+.ArialFont16ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 16pt; FONT-WEIGHT: 900
+}
+.ArialFont16ptBlueBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #0084cb; FONT-SIZE: 16pt; FONT-WEIGHT: 900
+}
+.ArialFont20ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 20pt; FONT-WEIGHT: 900
+}
+.ArialFont9ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 9pt; FONT-WEIGHT: 900
+}
+.ArialFont8ptRed {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 8pt
+}
+.ArialFont9ptRed {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 9pt
+}
+.ArialFont10ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 10pt; FONT-WEIGHT: 900
+}
+.ArialFont11ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+.ArialFont12ptRedBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #cb0000; FONT-SIZE: 12pt; FONT-WEIGHT: 900
+}
+.ArialFont10ptBlack {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #000000; FONT-SIZE: 10pt
+}
+.ArialFont9ptBlack {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #000000; FONT-SIZE: 9pt
+}
+.ArialFont9ptBlackBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #000000; FONT-SIZE: 9pt; FONT-WEIGHT: 900
+}
+.ArialFont8ptBlack {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #000000; FONT-SIZE: 8pt
+}
+.ArialFont8ptGreyDark {
+	LINE-HEIGHT: 12px; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 8pt
+}
+.ArialFont9ptGreyDark {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 9pt
+}
+.ArialFont10ptGreyDark {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 10pt
+}
+.ArialFont12ptGreyDarkBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 12pt; FONT-WEIGHT: 900
+}
+.ArialFont9ptGreyDarkBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 9pt; FONT-WEIGHT: 900
+}
+.ArialFont9ptGrey {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #999999; FONT-SIZE: 9pt
+}
+.ArialFont8ptGrey {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #999999; FONT-SIZE: 8pt
+}
+.ArialFont8ptGreyBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #999999; FONT-SIZE: 8pt; FONT-WEIGHT: 900
+}
+.ArialFont7ptGrey {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #999999; FONT-SIZE: 7pt
+}
+.ArialFont7ptGreyDark {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 7pt
+}
+.ArialFont11ptGreyDarkBold {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666666; FONT-SIZE: 11pt; FONT-WEIGHT: 900
+}
+.VerticleLine {
+	BORDER-RIGHT: grey 1px solid
+}
+.HomeTableBorder {
+	BORDER-BOTTOM: #46b3e3 1px solid; BORDER-LEFT: #46b3e3 1px solid; BORDER-TOP: #46b3e3 1px solid; BORDER-RIGHT: #46b3e3 1px solid
+}
+.spacer {
+	BORDER-BOTTOM: #007ac3 1px dotted; LINE-HEIGHT: 15px
+}
+P.family {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; MARGIN-BOTTOM: 10px; COLOR: #666; FONT-SIZE: 12px
+}
+UL LI.tc_list {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; MARGIN-BOTTOM: 10px; COLOR: #666; MARGIN-LEFT: 15px; FONT-SIZE: 12px
+}
+DIV.insurance {
+	PADDING-BOTTOM: 8px; PADDING-LEFT: 0px; WIDTH: 470px; PADDING-RIGHT: 0px; FLOAT: left; HEIGHT: 20px; MARGIN-LEFT: auto; MARGIN-RIGHT: auto; PADDING-TOP: 8px
+}
+.fam_header {
+	TEXT-TRANSFORM: uppercase; COLOR: #c00; FONT-SIZE: 12px
+}
+.insur_left {
+	PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 357px; PADDING-RIGHT: 5px; DISPLAY: inline; BACKGROUND: url(/IMG/insurance_gradient.jpg) repeat-x; FLOAT: left; HEIGHT: 120px; PADDING-TOP: 5px
+}
+.insur_right {
+	PADDING-BOTTOM: 15px; PADDING-LEFT: 5px; WIDTH: 357px; PADDING-RIGHT: 5px; DISPLAY: inline; BACKGROUND: url(/IMG/insurance_gradient.jpg) repeat-x; FLOAT: left; HEIGHT: 100px; MARGIN-LEFT: 5px; PADDING-TOP: 15px
+}
+H3.insur {
+	TEXT-ALIGN: left; FONT-FAMILY: Arial, Helvetica, sans-serif; MARGIN-BOTTOM: -3px; COLOR: #007fc4; FONT-SIZE: 28px; FONT-WEIGHT: 100
+}
+P.insurance {
+	MARGIN-BOTTOM: 10px
+}
+.clear {
+	WIDTH: 0px; DISPLAY: block; HEIGHT: 0px; VISIBILITY: hidden; CLEAR: both; OVERFLOW: hidden
+}
+.clearfix:after {
+	DISPLAY: block; HEIGHT: 0px; VISIBILITY: hidden; CLEAR: both; CONTENT: "."
+}
+.clearfix {
+	DISPLAY: inline-block
+}
+* HTML .clearfix {
+	HEIGHT: 1%
+}
+.clearfix {
+	DISPLAY: block
+}
+DIV.dvPackages {
+	Z-INDEX: 2000; POSITION: absolute
+}
+DIV.dvFlights {
+	Z-INDEX: 2000; POSITION: absolute
+}
+DIV.dvHotels {
+	Z-INDEX: 1500; POSITION: absolute
+}
+DIV.dvDynPkg {
+	Z-INDEX: 1500; POSITION: absolute
+}
+.topnav {
+	PADDING-BOTTOM: 25px; PADDING-LEFT: 0px; WIDTH: 190px; PADDING-RIGHT: 28px; FONT-FAMILY: Arial, Helvetica, sans-serif; PADDING-TOP: 40px
+}
+UL.topnav {
+	PADDING-BOTTOM: 10px; LINE-HEIGHT: 0.5em; LIST-STYLE-TYPE: none; MARGIN: 0px; PADDING-LEFT: 10px; PADDING-RIGHT: 10px; FONT-SIZE: 1em; LIST-STYLE-IMAGE: none; PADDING-TOP: 10px
+}
+#navi {
+	BORDER-LEFT: #83c4e8 1px solid; WIDTH: 212px; BACKGROUND: #fff; BORDER-RIGHT: #83c4e8 1px solid
+}
+UL.topnav .dotted {
+	BORDER-BOTTOM: #999 1px dotted; PADDING-BOTTOM: 3px
+}
+UL.topnav LI A {
+	PADDING-BOTTOM: 2px; LINE-HEIGHT: 10px; PADDING-LEFT: 5px; PADDING-RIGHT: 5px; DISPLAY: block; COLOR: #666; FONT-SIZE: 11px; FONT-WEIGHT: bolder; TEXT-DECORATION: none; PADDING-TOP: 2px
+}
+UL.topnav LI A:hover {
+	BACKGROUND-COLOR: #fff; COLOR: #048ecf
+}
+UL.topnav UL {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: none; PADDING-TOP: 0px
+}
+UL.topnav UL LI {
+	PADDING-BOTTOM: 0px; LIST-STYLE-TYPE: none; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; CLEAR: both; LIST-STYLE-IMAGE: none; PADDING-TOP: 0px
+}
+UL.topnav UL LI A {
+	OUTLINE-STYLE: none; OUTLINE-COLOR: invert; PADDING-LEFT: 20px; OUTLINE-WIDTH: 0px; FONT-SIZE: 10px; FONT-WEIGHT: normal
+}
+UL.topnav UL LI A:hover {
+	BACKGROUND-COLOR: #fff; COLOR: #666
+}
+UL.topnav UL UL LI A {
+	PADDING-LEFT: 40px; COLOR: silver
+}
+UL.topnav UL UL LI A:hover {
+	BACKGROUND-COLOR: #fff; COLOR: #666
+}
+UL.topnav SPAN {
+	FLOAT: right
+}
+.clearboath {
+	CLEAR: both
+}
+BODY {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+HTML {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+#new_header {
+	MARGIN-BOTTOM: 20px
+}
+#new_header_promo {
+	MARGIN-BOTTOM: 10px
+}
+#wrapper {
+	MARGIN: 0px auto; WIDTH: 980px
+}
+#wrapper DIV.container {
+	POSITION: relative; PADDING-BOTTOM: 0px; MARGIN: 0px 0px 20px; PADDING-LEFT: 0px; WIDTH: 980px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+.left_col {
+	Z-INDEX: 100; POSITION: absolute; WIDTH: 214px; FLOAT: left; HEIGHT: 520px; TOP: -15px !important; LEFT: 15px
+}
+.left_col_promo {
+	Z-INDEX: 100; POSITION: absolute; WIDTH: 214px; FLOAT: left; HEIGHT: 520px; TOP: 0px; LEFT: 15px
+}
+.left_col2 {
+	PADDING-BOTTOM: 0px; MARGIN: 300px 0px 0px 15px; PADDING-LEFT: 0px; WIDTH: 214px; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 0px
+}
+.left_col2_2 {
+	PADDING-BOTTOM: 0px; MARGIN: 200px 0px 0px 15px; PADDING-LEFT: 0px; WIDTH: 214px; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 0px
+}
+.left_col2_2_promo {
+	PADDING-BOTTOM: 0px; MARGIN: 520px 0px 0px 15px; PADDING-LEFT: 0px; WIDTH: 214px; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 0px
+}
+.left_col3 {
+	TEXT-ALIGN: justify; PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 231px; PADDING-RIGHT: 5px; DISPLAY: inline; FLOAT: left; HEIGHT: 85px; BORDER-RIGHT: #999 1px solid; PADDING-TOP: 5px
+}
+.mid_col3 {
+	PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 231px; PADDING-RIGHT: 5px; DISPLAY: inline; FLOAT: left; HEIGHT: 85px; BORDER-RIGHT: #999 1px solid; PADDING-TOP: 5px
+}
+.right_col3 {
+	PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 231px; PADDING-RIGHT: 5px; DISPLAY: inline; FLOAT: left; HEIGHT: 85px; PADDING-TOP: 5px
+}
+.para_copy {
+	PADDING-BOTTOM: 5px; MARGIN-TOP: 0px; PADDING-LEFT: 5px; WIDTH: 731px; PADDING-RIGHT: 5px; MARGIN-BOTTOM: 0px; BACKGROUND: url(../img/home_copy_bg.jpg) no-repeat; HEIGHT: 95px !important; PADDING-TOP: 5px
+}
+.para_copy2 {
+	PADDING-BOTTOM: 5px; MARGIN-TOP: 0px; PADDING-LEFT: 5px; WIDTH: 731px; PADDING-RIGHT: 5px; MARGIN-BOTTOM: 0px; BACKGROUND: url(../img/home_copy_bg.jpg) no-repeat; HEIGHT: 95px !important; PADDING-TOP: 4px
+}
+H1.home {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #333; FONT-SIZE: 1.2em
+}
+H1.home2 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #333; FONT-SIZE: 1em
+}
+H3.blue {
+	TEXT-ALIGN: left; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #39c; FONT-SIZE: 16px
+}
+P.paragraph {
+	LINE-HEIGHT: 13px; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666; FONT-SIZE: 0.9em
+}
+P.paragraph2 {
+	LINE-HEIGHT: 12px; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #666; FONT-SIZE: 0.8em
+}
+#promo_content {
+	WIDTH: 980px; HEIGHT: 250px
+}
+#promo_content2 {
+	WIDTH: 980px; HEIGHT: 303px !important
+}
+.promo_copy {
+	TEXT-ALIGN: justify; PADDING-BOTTOM: 20px; PADDING-LEFT: 20px; WIDTH: 691px; PADDING-RIGHT: 20px; DISPLAY: inline; BACKGROUND: #fff; FLOAT: right; PADDING-TOP: 20px
+}
+.promo_copy_form {
+	TEXT-ALIGN: justify; PADDING-BOTTOM: 20px; PADDING-LEFT: 20px; WIDTH: 690px; PADDING-RIGHT: 20px; DISPLAY: inline; BACKGROUND: url(../img/Price_Drop_Form.jpg) #333 no-repeat; FLOAT: right; HEIGHT: 330px !important; PADDING-TOP: 20px
+}
+.promo_copy_form2 {
+	TEXT-ALIGN: justify; PADDING-BOTTOM: 20px; PADDING-LEFT: 20px; WIDTH: 690px; PADDING-RIGHT: 20px; DISPLAY: inline; BACKGROUND: url(/fr/img/Price_Drop_Form.jpg) #333 no-repeat; FLOAT: right; HEIGHT: 330px !important; PADDING-TOP: 20px
+}
+.promo_img {
+	BORDER-BOTTOM: #83c4e9 1px solid; POSITION: relative; BORDER-LEFT: #83c4e9 1px solid; WIDTH: 720px; DISPLAY: block; BACKGROUND: #fff; FLOAT: right; BORDER-TOP: #83c4e9 1px solid; MARGIN-RIGHT: 15px; BORDER-RIGHT: #83c4e9 1px solid
+}
+.mice_type {
+	WIDTH: 720px; COLOR: #999; MARGIN-LEFT: 10px; FONT-SIZE: 10px; MARGIN-RIGHT: 10px
+}
+.main_promo {
+	MARGIN: 10px
+}
+P.promo {
+	MARGIN-BOTTOM: 10px; COLOR: #333; FONT-SIZE: 12px
+}
+UL LI.promo {
+	LIST-STYLE-TYPE: circle; MARGIN-LEFT: 10px
+}
+.main_content {
+	PADDING-BOTTOM: 0px !important; MARGIN: 10px 0px 0px 10px; PADDING-LEFT: 20px !important; WIDTH: 730px; PADDING-RIGHT: 0px !important; FLOAT: left; PADDING-TOP: 0px !important
+}
+.commitment_header {
+	TEXT-ALIGN: center; TEXT-TRANSFORM: uppercase; WIDTH: 731px; BACKGROUND: url(../img/our-commitment_header.jpg) no-repeat; HEIGHT: 26px; COLOR: #4d4d4d; FONT-SIZE: 18px; PADDING-TOP: 10px
+}
+.sidebar {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; WIDTH: 214px; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 0px
+}
+.clear {
+	CLEAR: left !important
+}
+.social_tab {
+	POSITION: absolute; TOP: 200px; RIGHT: -2px; center: 5px
+}
+H3.promo {
+	TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #333; FONT-SIZE: 16px
+}
+H2 {
+	FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #999; FONT-SIZE: 10px
+}
+#footer {
+	PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-LEFT: 0px; WIDTH: 980px; PADDING-RIGHT: 0px; FLOAT: left; PADDING-TOP: 0px
+}
+A IMG {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; BORDER-TOP: 0px; BORDER-RIGHT: 0px
+}
+DIV.wrap {
+	TEXT-ALIGN: left; MARGIN: 0px; WIDTH: 980px
+}
+DIV#top DIV#nav {
+	MARGIN: 0px; WIDTH: 970px; FLOAT: left; HEIGHT: 52px; CLEAR: both
+}
+DIV#top DIV#nav UL {
+	LIST-STYLE-TYPE: none; WIDTH: 970px; FLOAT: left; HEIGHT: 52px
+}
+DIV#nav UL LI {
+	FLOAT: left; HEIGHT: 52px
+}
+DIV#nav UL LI A {
+	BORDER-BOTTOM: 0px; BORDER-LEFT: 0px; LINE-HEIGHT: 52px; TEXT-INDENT: -9999px; DISPLAY: block; HEIGHT: 52px; BORDER-TOP: 0px; BORDER-RIGHT: 0px
+}
+DIV#header {
+	MARGIN: 0px
+}
+DIV#video-header {
+	MARGIN: 0px; HEIGHT: 683px
+}
+DIV#header DIV.wrap {
+	HEIGHT: 250px
+}
+DIV#header DIV#slide-holder {
+	Z-INDEX: 40; POSITION: absolute; WIDTH: 980px; HEIGHT: 250px
+}
+DIV#header DIV#slide-holder DIV#slide-runner {
+	POSITION: absolute; WIDTH: 980px; HEIGHT: 250px; OVERFLOW: hidden; TOP: 0px; LEFT: 0px
+}
+DIV#header DIV#slide-holder IMG {
+	POSITION: absolute; MARGIN: 0px; DISPLAY: none
+}
+DIV#header DIV#slide-holder DIV#slide-controls {
+	POSITION: absolute; WIDTH: 77%; BOTTOM: 0px; DISPLAY: none; BACKGROUND: url(../img/PromoBox_bg.png) no-repeat; HEIGHT: 36px; RIGHT: 0px
+}
+DIV#header DIV#slide-holder DIV#slide-controls P.text {
+	LINE-HEIGHT: 16px; TEXT-TRANSFORM: uppercase; MARGIN: 10px 0px 0px 20px; DISPLAY: none; FLOAT: left; COLOR: #000; FONT-SIZE: 9px
+}
+DIV#header DIV#slide-holder DIV#slide-controls P#slide-nav {
+	MARGIN: 6px 15px 0px 0px; DISPLAY: inline; FLOAT: right; HEIGHT: 24px
+}
+DIV#header DIV#slide-holder DIV#slide-controls P#slide-nav A {
+	TEXT-ALIGN: center; LINE-HEIGHT: 24px; MARGIN: 0px 5px 0px 0px; WIDTH: 24px; DISPLAY: inline; BACKGROUND-REPEAT: no-repeat; BACKGROUND-POSITION: 0px 0px; FLOAT: left; HEIGHT: 24px; COLOR: #0081c6; FONT-SIZE: 11px; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+DIV#header DIV#slide-holder DIV#slide-controls P#slide-nav A.on {
+	BACKGROUND-POSITION: 0px -24px; COLOR: #fff
+}
+DIV#header DIV#slide-holder DIV#slide-controls P#slide-nav A {
+	BACKGROUND-IMAGE: url(/promo/PromoBox/images/silde-nav.png)
+}
+DIV#nav UL LI A {
+	BACKGROUND: url(/promo/PromoBoximages/nav.png) no-repeat
+}
+#container {
+	POSITION: relative; TEXT-ALIGN: left; PADDING-BOTTOM: 0px; MARGIN: 0px auto 15px; PADDING-LEFT: 0px; WIDTH: 705px; PADDING-RIGHT: 15px; HEIGHT: 188px; PADDING-TOP: 0px
+}
+#slider UL {
+	POSITION: relative; PADDING-BOTTOM: 0px; LIST-STYLE-TYPE: none; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: block; LIST-STYLE-IMAGE: none; PADDING-TOP: 0px
+}
+#slider LI {
+	POSITION: relative; PADDING-BOTTOM: 0px; LIST-STYLE-TYPE: none; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: block; LIST-STYLE-IMAGE: none; PADDING-TOP: 0px
+}
+#slider {
+	MARGIN: 0px 0px 0px 9px; WIDTH: 690px !important; HEIGHT: 188px; OVERFLOW: hidden
+}
+#slider LI {
+	MARGIN: 0px 0px 0px 9px; WIDTH: 690px !important; HEIGHT: 188px; OVERFLOW: hidden
+}
+OL {
+	PADDING-BOTTOM: 0px; MARGIN: -280px -30px -220px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; HEIGHT: 28px; FONT-SIZE: 12px; PADDING-TOP: 0px
+}
+OL LI {
+	PADDING-BOTTOM: 0px; LINE-HEIGHT: 28px; LIST-STYLE-TYPE: none; MARGIN: 0px 10px 0px 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; FLOAT: left; HEIGHT: 28px; LIST-STYLE-IMAGE: none; PADDING-TOP: 0px
+}
+OL LI A {
+	BORDER-BOTTOM: #ccc 1px solid; BORDER-LEFT: #ccc 1px solid; PADDING-BOTTOM: 0px; LINE-HEIGHT: 28px; PADDING-LEFT: 10px; PADDING-RIGHT: 10px; BACKGROUND: #e5e5e5; FLOAT: left; HEIGHT: 28px; COLOR: #555; BORDER-TOP: #ccc 1px solid; BORDER-RIGHT: #ccc 1px solid; TEXT-DECORATION: none; PADDING-TOP: 0px
+}
+OL LI.current A {
+	BACKGROUND: #0081c6; COLOR: #fff
+}
+OL LI A:focus {
+	OUTLINE-STYLE: none; OUTLINE-COLOR: invert; OUTLINE-WIDTH: medium
+}
+.prevBtn A:focus {
+	OUTLINE-STYLE: none; OUTLINE-COLOR: invert; OUTLINE-WIDTH: medium
+}
+.nextBtn A:focus {
+	OUTLINE-STYLE: none; OUTLINE-COLOR: invert; OUTLINE-WIDTH: medium
+}
+.graphic {
+	PADDING-BOTTOM: 0px; TEXT-INDENT: -8000px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: block; OVERFLOW: hidden; PADDING-TOP: 0px
+}
+.prevBtn {
+	PADDING-BOTTOM: 0px; TEXT-INDENT: -8000px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: block; OVERFLOW: hidden; PADDING-TOP: 0px
+}
+.nextBtn {
+	PADDING-BOTTOM: 0px; TEXT-INDENT: -8000px; MARGIN: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; DISPLAY: block; OVERFLOW: hidden; PADDING-TOP: 0px
+}
+.prevBtn {
+	Z-INDEX: 1000; POSITION: absolute; WIDTH: 28px; DISPLAY: block; BACKGROUND: url(/img/btn_prev.jpg) no-repeat 0px 0px; HEIGHT: 183px; TOP: 0px; CURSOR: pointer; LEFT: -7px !important
+}
+.nextBtn {
+	Z-INDEX: 1000; POSITION: absolute; WIDTH: 28px; DISPLAY: block; BACKGROUND: url(/img/btn_prev.jpg) no-repeat 0px 0px; HEIGHT: 183px; TOP: 0px; CURSOR: pointer; LEFT: -7px !important
+}
+.nextBtn {
+	LEFT: 695px !important
+}
+.nextBtn {
+	BACKGROUND: url(/img/btn_next.jpg) no-repeat 0px 0px
+}
+#mod_wrapper {
+	WIDTH: 730px
+}
+P.mod_gateway {
+	POSITION: relative; WIDTH: 180px; DISPLAY: none; COLOR: #333; FONT-SIZE: 12px; TOP: 10px; LEFT: 435px !important
+}
+P.mod_gateway2 {
+	POSITION: relative; WIDTH: 180px; DISPLAY: none; COLOR: #333; FONT-SIZE: 12px; TOP: 10px; LEFT: 390px !important
+}
+#gateway_content {
+	POSITION: relative; PADDING-BOTTOM: 2px; PADDING-LEFT: 2px; WIDTH: 730px !important; PADDING-RIGHT: 2px; BACKGROUND: url(/img/gateway_bg.png) no-repeat; PADDING-TOP: 2px; LEFT: -2px !important
+}
+#gateway_content2 {
+	POSITION: relative; PADDING-BOTTOM: 12px; PADDING-LEFT: 12px; WIDTH: 730px !important; PADDING-RIGHT: 12px; BACKGROUND: url(/img/gateway_bg.png) no-repeat; PADDING-TOP: 12px; LEFT: -2px !important
+}
+SPAN.gateway_header {
+	POSITION: relative; TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; LETTER-SPACING: -1px; COLOR: #4b4b4b; MARGIN-LEFT: 60px; FONT-SIZE: 18px; TOP: 10px; LEFT: 5px
+}
+SPAN.gateway_header2 {
+	TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; LETTER-SPACING: -1px; HEIGHT: 36px; COLOR: #4b4b4b; MARGIN-LEFT: 60px; FONT-SIZE: 18px
+}
+#SelloffForm {
+	Z-INDEX: 1000; POSITION: relative; WIDTH: 180px; TOP: -9px; LEFT: 555px !important
+}
+.mod_content {
+	MARGIN: 0px 5px; WIDTH: 218px; FLOAT: left; HEIGHT: 163px
+}
+SPAN.header_bold {
+	TEXT-ALIGN: center; TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #fff; FONT-SIZE: 14px; FONT-WEIGHT: bold
+}
+.mod_header {
+	TEXT-ALIGN: center; PADDING-BOTTOM: 6px; TEXT-TRANSFORM: uppercase; PADDING-LEFT: 0px; WIDTH: 218px; PADDING-RIGHT: 0px; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND: #393939; HEIGHT: 18px; COLOR: #fff; FONT-SIZE: 14px; FONT-WEIGHT: 100; PADDING-TOP: 6px
+}
+.mod_image {
+	WIDTH: 218px; HEIGHT: 167px
+}
+.button_view {
+	Z-INDEX: 100; POSITION: absolute; TEXT-ALIGN: center; WIDTH: 250px; TOP: 105px
+}
+.feature_text {
+	Z-INDEX: 10; POSITION: relative; TEXT-ALIGN: center; WIDTH: 200px; COLOR: #215d72; TOP: 40px; LEFT: 10px
+}
+.red {
+	COLOR: #c00; FONT-SIZE: 16px; FONT-WEIGHT: bold
+}
+.line {
+	TEXT-DECORATION: line-through
+}
+A.grey:link {
+	COLOR: #666; TEXT-DECORATION: none
+}
+A.grey:active {
+	COLOR: #666; TEXT-DECORATION: none
+}
+A.grey:visited {
+	COLOR: #666; TEXT-DECORATION: none
+}
+A.grey:hover {
+	COLOR: #666; TEXT-DECORATION: none
+}
+#container_attractions {
+	WIDTH: 940px
+}
+#main-content_attractions {
+	BORDER-BOTTOM: #fff 5px solid; BORDER-LEFT: #fff 5px solid; PADDING-BOTTOM: 15px; BACKGROUND-COLOR: #ecfafb; MARGIN-TOP: 0px; PADDING-LEFT: 15px; WIDTH: 100%; PADDING-RIGHT: 15px; BACKGROUND-REPEAT: repeat-x; BACKGROUND-POSITION: 100% 100%; FLOAT: left; BORDER-TOP: #fff 5px solid; BORDER-RIGHT: #fff 5px solid; PADDING-TOP: 15px; -moz-border-radius: 10px; -ie-border-radius: 6px
+}
+#list_header_attractions {
+	WIDTH: 940px !important; HEIGHT: 25px
+}
+SPAN.one_attractions {
+	TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #06c; MARGIN-LEFT: 25px !important; FONT-SIZE: 14px; FONT-WEIGHT: 600
+}
+SPAN.two_attractions {
+	TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #06c; MARGIN-LEFT: 60px !important; FONT-SIZE: 14px; FONT-WEIGHT: 600
+}
+SPAN.three_attractions {
+	TEXT-TRANSFORM: uppercase; FONT-FAMILY: Arial, Helvetica, sans-serif; COLOR: #06c; MARGIN-LEFT: 370px !important; FONT-SIZE: 14px; FONT-WEIGHT: 600
+}
+UL.attractions {
+	TEXT-ALIGN: left; LINE-HEIGHT: 14px; DISPLAY: inline; FONT-FAMILY: Arial, Helvetica, sans-serif; FLOAT: left; COLOR: #666; MARGIN-LEFT: 40px !important; FONT-SIZE: 11px; FONT-WEIGHT: 100; LIST-STYLE-IMAGE: url(../img/Red_Arrow.png)
+}
+#Social1 {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 150px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social1_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 200px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 150px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social1_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social1:hover {
+	RIGHT: 125px
+}
+#Social1:hover #Social1_inner {
+	RIGHT: 0px
+}
+#Social2 {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 205px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social2_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 205px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social2_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social2:hover {
+	RIGHT: 125px
+}
+#Social2:hover #Social2_inner {
+	RIGHT: 0px
+}
+#Social3 {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 260px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social3_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 260px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social3_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social3:hover {
+	RIGHT: 125px
+}
+#Social3:hover #Social3_inner {
+	RIGHT: 0px
+}
+#Social4 {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 315px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social4_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 315px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social4_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social4:hover {
+	RIGHT: 125px
+}
+#Social4:hover #Social4_inner {
+	RIGHT: 0px
+}
+#Social1fr {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 150px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social1fr_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 150px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social1fr_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social1fr:hover {
+	RIGHT: 165px
+}
+#Social1fr:hover #Social1_inner {
+	RIGHT: 0px
+}
+#Social2fr {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 205px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social2fr_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 205px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social2fr_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social2fr:hover {
+	RIGHT: 165px
+}
+#Social2fr:hover #Social2_inner {
+	RIGHT: 0px
+}
+#Social3fr {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 260px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social3fr_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 260px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social3fr_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social3fr:hover {
+	RIGHT: 165px
+}
+#Social3fr:hover #Social3_inner {
+	RIGHT: 0px
+}
+#Social4fr {
+	Z-INDEX: 1000; POSITION: fixed; TEXT-ALIGN: center; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 35px; PADDING-RIGHT: 0px; TOP: 315px; RIGHT: 18px; PADDING-TOP: 0px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social4fr_inner {
+	POSITION: fixed; TEXT-ALIGN: left; PADDING-BOTTOM: 15px; PADDING-LEFT: 15px; WIDTH: 160px; PADDING-RIGHT: 15px; BACKGROUND: #000; HEIGHT: 89px; TOP: 315px; RIGHT: 10px; PADDING-TOP: 15px; -webkit-transition-duration: 0.3s; -moz-transition-duration: 0.3s; -o-transition-duration: 0.3s; transition-duration: 0.3s
+}
+#Social4fr_inner .text_box {
+	WIDTH: 160px; MARGIN-BOTTOM: 5px
+}
+#Social4fr:hover {
+	RIGHT: 165px
+}
+#Social4fr:hover #Social4_inner {
+	RIGHT: 0px
+}
+.promo_gateway_header {
+	MARGIN-TOP: 10px; WIDTH: 700px; BACKGROUND: url(/img/promo_gateway_header.jpg) no-repeat; HEIGHT: 34px; MARGIN-LEFT: 10px; MARGIN-RIGHT: 10px
+}
+.promo_gateway_headerfr {
+	MARGIN-TOP: 10px; WIDTH: 700px; BACKGROUND: url(/fr/img/promo_gateway_header.jpg) no-repeat; HEIGHT: 34px; MARGIN-LEFT: 10px; MARGIN-RIGHT: 10px
+}
+.promo_gateway {
+	POSITION: relative; WIDTH: 200px; HEIGHT: 25px; TOP: 7px !important; LEFT: 540px
+}
+#main_para {
+	MARGIN: 10px
+}
+.main_banner {
+	MARGIN: 10px
+}
+SPAN.city {
+	PADDING-BOTTOM: 0px; TEXT-TRANSFORM: uppercase; PADDING-LEFT: 12px; PADDING-RIGHT: 0px; FLOAT: left; COLOR: #fff; FONT-SIZE: 18px; FONT-WEIGHT: 100 !important; PADDING-TOP: 13px
+}
+.gateway_header3 {
+	MARGIN: 0px 10px; BACKGROUND: url(../img/gateway_header2_bg.jpg) #0cf no-repeat; HEIGHT: 44px
+}
+.wedding_content {
+	WIDTH: 680px; DISPLAY: inline; MARGIN-BOTTOM: 10px; FLOAT: left
+}
+.wedding_header {
+	PADDING-BOTTOM: 5px; PADDING-LEFT: 5px; WIDTH: 100%; PADDING-RIGHT: 5px; BACKGROUND: #9c6; HEIGHT: 20px; PADDING-TOP: 5px
+}
+P.wedding {
+	FONT-FAMILY: "Trebuchet MS", Arial, Helvetica, sans-serif; COLOR: #fff; FONT-SIZE: 14px
+}
+UL.wedding {
+	TEXT-ALIGN: left; COLOR: #666; MARGIN-LEFT: 30px; FONT-SIZE: 12px
+}
+UL.wedding2 {
+	TEXT-ALIGN: left; COLOR: #666; MARGIN-LEFT: 10px
+}
+.wrapper_cuba {
+	POSITION: relative; WIDTH: 700px; MARGIN-BOTTOM: 10px; LEFT: 10px
+}

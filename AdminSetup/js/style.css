@@ -1,0 +1,158 @@
+a{color:#377605;font-size:14px}a:hover{color:#FF7200;font-size:14px}body,h1,h2,p,a{font-family:Arial, Helvetica, sans-serif}b,strong{font-weight:700;color:#000}#header{border-bottom:1px dotted #000;margin:0 0 20px;padding:20px 0}#header h1{font-size:36px;margin:0}#header h4{font-weight:400;margin:7px 0 0}#header h4 a{text-decoration:none}h1,h2,h3,h4,h5,h6{font-family:"Trebuchet MS",Verdana,Arial,Helvetica,sans-serif;font-weight:400}
+#alert-Box{padding-bottom:24px;background:url('../images/bg-box-bottom.gif') bottom left no-repeat}
+#alert-InBox{padding-top:15px;background:url('../images/bg-box-top.png') top left no-repeat}#alert-BoxContent{background:url('../images/bg-box-body.gif') top left repeat-y;padding:0 20px}#alert-BoxContenedor{padding:0 0 5px 55px;text-align:left;font-family:Verdana;font-size:12px;color:#000}#alert-BoxContenedor h1,#alert-BoxContenedor h2,#alert-BoxContenedor h3,#alert-BoxContenedor b,#alert-BoxContenedor strong{text-align:left;font-family:Verdana;font-size:12px;color:#000;font-weight:700;margin:0;padding:0}#alert-Buttons{text-align:right}#alert-Buttons input{margin:10px}#alert-BoxContenedor #BoxPromptInput{margin-top:5px}#alert-Box
+ .BoxAlert{background:url('../images/dialog-warning.png') top left no-repeat}#alert-Box .BoxConfirm{background:url('../images/delete.gif') top left no-repeat}#alert-Box .BoxPrompt{background:url('../images/dialog-help.png') top left no-repeat}#alert-Box .BoxInfo{background:url('../images/info.gif') top left no-repeat}#alert-Box .BoxError{background:url('../images/dialog-error.png') top left no-repeat}body{margin:0;padding:0}
+ Table#childtable
+{
+	font-family: helvetica, sans-serif;
+	color: #333;
+	font-size: 0.7em;
+	border-bottom: #929292 1px solid;
+	border-left: #929292 1px solid;
+	border-top: #929292 1px solid;
+	border-right: #929292 1px solid;
+	background-color: white;
+	width: 98%;
+}
+
+
+Table#childtable1
+{
+	font-family:Tahoma,Helvetica,sans-serif;
+	color:Red;
+	font-size:8px;
+	border-bottom:#6d7965 1px solid;
+	border-left:#6d7965 1px solid;
+	border-top:#6d7965 1px solid;
+	border-right:#6d7965 1px solid
+	}
+	.lab
+	{
+		font-family:Tahoma,Helvetica,sans-serif;
+		color:Red;font-size:8px
+		}
+		td
+		{
+			font-family:Tahoma,Helvetica,sans-serif;
+			color:#333;
+			font-size:11px;
+			height:2px;
+			text-decoration:none
+			}
+td#mytd
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Images/head1.png);
+}
+td#mytd1
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Image/head1.png);
+}
+td#mytd5
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Image/head1.png);
+}
+td#mytd51
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Image/head1.png);
+}
+td#mytd52
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Image/head1.png);
+}
+td#mytd53
+{
+	font-family: helvetica, sans-serif;
+	color: white;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Image/head1.png);
+}
+td#mytd59
+{
+	font-family: helvetica, sans-serif;
+	color: black;
+	font-size: 1.1em;
+	padding-left: 5px;
+	background-repeat: repeat-x;
+	background-position: left top;
+	height: 25px;
+	font-weight: normal;
+	background-image: url(../../Images/ShowHead.png);
+}
+td#mytd101{font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}td#mytd2 {font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}td#mytd45{font-family:Tahoma,Helvetica,sans-serif;color:#446400;font-size:11px;text-decoration:underline}td#mytd46{font-family:Tahoma,Helvetica,sans-serif;color:#446400;font-size:10px}.rotatespan{-webkit-transform:rotate(-60deg);-moz-transform:rotate(-60deg);transform:rotate(-60deg);position:absolute;filter:progid}.box_rotate{-moz-transform:rotate(7.5deg);-o-transform:rotate(7.5deg);-webkit-transform:rotate(-50deg)}.td#mytd1{font-family:Tahoma,Helvetica,sans-serif;background-color:#d1deb6;color:darkgreen;font-size:12px;padding-left:5px;font-weight:700}td#mytd5,td#mytd2{font-family:Tahoma,Helvetica,sans-serif;background-color:#cce5a3;color:#d1deb6;font-size:12px;padding-left:5px;font-weight:700}tr#mytd1{font-family:Tahoma,Helvetica,sans-serif;background-color:#cce5a3;color:darkgreen;font-size:12px;padding-left:5px;font-weight:700}.Watermark{font-family:Tahoma, Tahoma, Tahoma;font-size:12px;color:darkgray}.RadComboBoxDropDown_Default .rcbList .rcbHovered{background:LightGreen;font-weight:700}.cal_Theme1 .ajax__calendar_container{background-color:#ddffcd;border:solid 1px #ccc}.cal_Theme1 .ajax__calendar_header{background-color:#0a0;margin-bottom:4px}.cal_Theme1 .ajax__calendar_title,.cal_Theme1 .ajax__calendar_next,.cal_Theme1 .ajax__calendar_prev{color:#ddffcd;padding-top:3px}.cal_Theme1 .ajax__calendar_body{background-color:#fff;border:solid 1px #ccc}.cal_Theme1 .ajax__calendar_dayname{text-align:center;font-weight:700;margin-bottom:4px;margin-top:2px}.cal_Theme1 .ajax__calendar_day{text-align:center}.cal_Theme1 .ajax__calendar_hover .ajax__calendar_day,.cal_Theme1 .ajax__calendar_hover .ajax__calendar_month,.cal_Theme1 .ajax__calendar_hover .ajax__calendar_year,.cal_Theme1 .ajax__calendar_active{color:#004080;font-weight:700;background-color:#fff}.cal_Theme1 .ajax__calendar_today{font-weight:700}.cal_Theme1 .ajax__calendar_other,.cal_Theme1 .ajax__calendar_hover .ajax__calendar_today,.cal_Theme1 .ajax__calendar_hover .ajax__calendar_title{color:#bbb}.modalBackground{height:100%;background-color:gray;filter:alpha(opacity=50);opacity:0.7}
+td#mytd501{font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}td#mytd1{font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}
+td#mytd510{font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}
+td#mytd520{font-family:Arial,Helvetica,sans-serif;color:white;font-size:14px;padding-left:5px;background-repeat:repeat-x;background-position:left top;background-color:#A2A2A2;height:30px;font-weight:700}
+.modalBackground
+        {
+            position: absolute;
+            z-index: 100;
+            top: 0px;
+            left: 0px;
+            background-color: #000;
+            filter: alpha(opacity=60);
+            -moz-opacity: 0.6;
+            opacity: 0.6;
+        }
+        ::-webkit-scrollbar-track
+{
+ -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+ border-radius: 10px;
+ background-color: #008FC6;
+}
+::-webkit-scrollbar
+{
+ width: 12px;
+ background-color: #008FC6;
+}
+::-webkit-scrollbar-thumb
+{
+ border-radius: 10px;
+ -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+ background-color: #555;
+}
+
